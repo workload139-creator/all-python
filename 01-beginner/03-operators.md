@@ -1,33 +1,22 @@
-# 03 — Operators and expressions
+# 03 — Operators
 
 ```python
 a, b = 17, 5
-print(a + b)   # addition
-print(a - b)   # subtraction
-print(a * b)   # multiplication
-print(a / b)   # true division
-print(a // b)  # floor division
-print(a % b)   # remainder
-print(a ** b)  # power
+print(a + b, a - b, a * b)
+print(a / b, a // b, a % b, a ** b)
+print(a == b, a != b, a >= b)
 ```
 
-Comparison operators: `== != < <= > >=`. They produce booleans.
-
-Logical operators: `and`, `or`, `not`.
+Arithmetic: `+ - * / // % **`. Comparisons: `== != < <= > >=`. Logic: `and or not`. Assignment shortcuts: `+= -= *=`.
 
 ```python
 age = 20
 has_id = True
-can_enter = age >= 18 and has_id
-print(can_enter)
+print(age >= 18 and has_id)
 ```
 
-Assignment shortcuts include `+=`, `-=`, `*=`. Use parentheses when an expression might be hard to read. Learn precedence, but prioritize clarity.
+Use parentheses when they improve clarity.
 
-## Practice
-1. Calculate total price for 3 items.
-2. Find quotient and remainder when 29 is divided by 4.
-3. Check whether a number is between 10 and 50 inclusive.
-4. Check whether a username is non-empty and an age is at least 13.
+**Practice:** bill for 3 items; quotient/remainder of 29 divided by 4; check range 10–50; validate non-empty username.
 
-**Mini project:** a bill calculator with subtotal, tax rate and final total.
+**Mini project:** bill calculator with subtotal, tax and total.

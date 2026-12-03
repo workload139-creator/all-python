@@ -1,30 +1,19 @@
 # 06 — Loops
 
-A `for` loop iterates over an iterable. `range(stop)` generates integers from 0 up to (not including) stop.
+`for` iterates over an iterable; `range(1, 6)` yields 1 through 5.
 
 ```python
-for number in range(1, 6):
-    print(number)
-```
+for n in range(1, 6):
+    print(n)
 
-A `while` loop repeats while its condition is true:
-
-```python
 attempts = 0
 while attempts < 3:
     print("Attempt", attempts + 1)
     attempts += 1
 ```
 
-- `break` exits the nearest loop.
-- `continue` skips to the next iteration.
-- Ensure a while-loop condition eventually changes, or it may run forever.
+`break` exits a loop; `continue` skips to its next iteration. Ensure a while condition can become false.
 
-## Practice
-1. Print 1 to 100.
-2. Print a multiplication table.
-3. Sum numbers from 1 to n.
-4. Count vowels in a word.
-5. Keep asking until the user enters `quit`.
+**Practice:** print 1–100; multiplication table; sum 1 to n; count vowels; repeat input until "quit".
 
-**Mini project:** number guessing game with limited attempts and replay option.
+**Mini project:** number guessing game with attempt limit and replay.

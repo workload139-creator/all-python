@@ -1,33 +1,17 @@
 # 07 — Strings
 
-Strings are immutable sequences of Unicode characters.
+Strings are immutable sequences.
 
 ```python
-message = "  Learn Python  "
-print(message.strip())
-print(message.lower())
-print(message.upper())
-print(message.replace("Python", "coding"))
-print(message[2:7])
-print(len(message))
+text = "  Learn Python  "
+print(text.strip(), text.lower(), text.upper())
+print(text.replace("Python", "coding"))
+print(text[2:7], len(text))
+print(" ".join(["learn", "python", "daily"]))
 ```
 
-Indexing starts at 0. Negative indexes count from the end. Slicing uses `sequence[start:stop:step]`; stop is excluded.
+Indexing starts at 0; negative indexes count from the end. Slice syntax is `sequence[start:stop:step]`, with stop excluded. Learn `split`, `join`, `find`, `startswith`, `endswith`.
 
-Useful methods: `split()`, `join()`, `find()`, `startswith()`, `endswith()`, `isnumeric()`.
+**Practice:** reverse a word; count words; normalize and test palindrome; split comma-separated text into clean words.
 
-```python
-words = ["learn", "python", "daily"]
-sentence = " ".join(words)
-print(sentence)
-```
-
-Do not build SQL queries by joining user-provided strings; use parameterized queries.
-
-## Practice
-1. Reverse a word using slicing.
-2. Count words in a sentence.
-3. Check whether text is a palindrome after normalizing case and spaces.
-4. Convert a comma-separated string into cleaned words.
-
-**Mini project:** text analyzer showing characters, words, vowels and most common words.
+**Mini project:** text analyzer for characters, words, vowels and frequent words.

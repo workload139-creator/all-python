@@ -1,37 +1,21 @@
-# 10 — Errors, exceptions and debugging
+# 10 — Errors and debugging
 
-Three broad error categories:
-- Syntax errors: code cannot be parsed.
-- Runtime exceptions: an operation fails while running.
-- Logic errors: code runs but gives the wrong result.
+Syntax errors prevent parsing. Runtime exceptions occur during execution. Logic errors produce incorrect results.
 
 ```python
 try:
     quantity = int(input("Quantity: "))
 except ValueError:
-    print("Quantity must be a whole number.")
+    print("Enter a whole number.")
 else:
     if quantity < 0:
         print("Quantity cannot be negative.")
     else:
-        print("Accepted:", quantity)
-finally:
-    print("Input step finished.")
+        print("Accepted", quantity)
 ```
 
-Catch specific exceptions, not every error. Do not hide failures with an empty `except:`.
+Catch specific exceptions; do not hide errors with bare `except:`. Debug by reading the traceback, locating the failing line, inspecting values/types, reproducing with a small input and adding a regression test.
 
-Debugging habits:
-1. Read the traceback from bottom upward.
-2. Identify the exact file and line.
-3. Print or inspect variable values and types.
-4. Reproduce with a small input.
-5. Fix the cause and add a regression test.
+**Practice:** handle division by zero; invalid integer; fix off-by-one loop; raise ValueError for invalid age.
 
-## Practice
-1. Handle division by zero.
-2. Handle invalid integer input.
-3. Fix an off-by-one loop bug.
-4. Write a function that raises `ValueError` for invalid age.
-
-**Mini project:** robust quiz app that validates answers and never crashes on expected bad input.
+**Mini project:** quiz app that validates input and handles expected errors.

@@ -1,62 +1,23 @@
-# Level 0 — Install and run Python
+# Level 0 — Setup
 
-## 1. Install
-Download Python 3 from [python.org](https://www.python.org/downloads/). On Windows, enable the option that adds Python to PATH if the installer offers it. Install VS Code or use another editor.
+1. Install Python 3 from https://www.python.org/downloads/ and an editor such as VS Code.
+2. Open a terminal and run `python --version` (some systems use `python3`).
+3. Create `main.py` with `print("Hello, Python!")` and run `python main.py`.
 
-Open a terminal and check:
-
-```bash
-python --version
-```
-
-On some systems the command is `python3 --version`.
-
-## 2. First folder
-
-```text
-python-practice/
-  main.py
-```
-
-Put this in `main.py`:
-
-```python
-print("Hello, Python!")
-```
-
-Run it:
-
-```bash
-python main.py
-```
-
-## 3. Virtual environment
-
-Inside a project folder:
-
+## Virtual environment
 ```bash
 python -m venv .venv
 ```
+Windows PowerShell: `.venv\\Scripts\\Activate.ps1`  
+macOS/Linux: `source .venv/bin/activate`
 
-Activate on Windows PowerShell:
+Install a package using `python -m pip install pytest`. Keep dependencies isolated per project.
 
-```powershell
-.venv\\Scripts\\Activate.ps1
-```
+## Learn your tools
+Understand files/folders, extensions, terminal paths, editor, Python interpreter, virtual environments and Git basics (status, add, commit, push).
 
-Activate on macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Install packages only inside the project's environment, for example `python -m pip install pytest`. Save dependencies with `python -m pip freeze > requirements.txt` for a simple project.
-
-## 4. Editor and terminal
-Learn to create files, open a folder, use the integrated terminal, run scripts, read error messages and search documentation.
-
-## Practice
-1. Print your name and a sentence about why you are learning Python.
-2. Create `about.py` and run it from the terminal.
-3. Make a virtual environment and install pytest.
-4. Explain the difference between Python itself, an editor and a terminal.
+## Exercises
+1. Print your name and learning goal.
+2. Run a script from the terminal.
+3. Create and activate a virtual environment.
+4. Explain the difference between Python, an editor and a terminal.
