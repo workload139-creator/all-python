@@ -1,0 +1,25 @@
+# Python glossary
+
+- **Expression:** code that evaluates to a value, e.g. `2 + 3`.
+- **Statement:** an instruction, e.g. `total = 5`.
+- **Variable:** a name bound to an object.
+- **Type:** describes an object's behavior, e.g. `int`, `str`, `list`.
+- **Mutable:** object can be changed in place, e.g. list and dict.
+- **Immutable:** object cannot be changed in place, e.g. int, str, tuple.
+- **Function:** reusable callable block defined with `def`.
+- **Argument / parameter:** value passed to a function / name in its definition.
+- **Return:** value sent back by a function.
+- **Iterable:** object you can loop over.
+- **Iterator:** object that yields values one at a time.
+- **Generator:** convenient iterator created with `yield`.
+- **Module:** Python file that can be imported.
+- **Package:** organized collection of modules.
+- **Exception:** an error/event handled with `try` / `except`.
+- **Class / instance:** blueprint-like type / object created from it.
+- **API:** interface through which software communicates.
+- **HTTP:** request-response protocol used by the web.
+- **Database transaction:** group of operations committed or rolled back together.
+- **Test:** executable check that expected behavior is correct.
+- **Deployment:** making software available in its target environment.
+- **Overfitting:** model learns training examples too closely and generalizes poorly.
+- **Data leakage:** information unavailable at prediction time accidentally enters training/evaluation.
