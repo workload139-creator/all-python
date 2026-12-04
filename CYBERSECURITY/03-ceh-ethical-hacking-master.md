@@ -1,6 +1,6 @@
 # Ethical Hacking / CEH Master Track — Foundations to Professional Practice
 
-This track teaches ethical security assessment in a controlled, authorized environment. “Master” means demonstrable competence—not a promise of certification or a shortcut to unauthorized access.
+This track teaches ethical security assessment in a controlled, authorized environment. “Master” means demonstrable competence—not a promise of certification or a shortcut to unauthorized access.\n\n**English support:** Learn technical words in [CEH & Cybersecurity English Vocabulary](11-ceh-english-vocabulary.md), with Hindi meanings and examples. For general speaking, grammar, reading and writing, use the separate [English Learning Academy](../ENGLISH/README.md).
 
 ## 0. Ethics, law, scope and safety — mandatory first
 - Written authorization, rules of engagement, scope, exclusions, test window and emergency contacts.
