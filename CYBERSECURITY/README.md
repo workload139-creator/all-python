@@ -1,6 +1,6 @@
 # Cybersecurity & Ethical Hacking — Job-Ready Learning Track
 
-**This is a separate track** from Python and Excel/SQL. Study it independently. Python scripting can be learned later as an optional advantage.
+**This is a separate track** from Python, English and Excel/SQL. Study it independently. Python scripting and English language practice can be learned in their own separate tracks.
 
 Goal: build foundations and practical evidence for entry-level roles such as SOC Analyst L1, Security Analyst Trainee, Network Security Support, Vulnerability Management Intern and Junior Web Security Tester. No course or certificate guarantees a job.
 
@@ -11,21 +11,22 @@ Goal: build foundations and practical evidence for entry-level roles such as SOC
 2. [Linux + Kali Linux Master](02-linux-kali-master.md) — Linux administration, shell, permissions, processes, services, logs, Kali setup and tool literacy.
 3. [CEH / Ethical Hacking Foundations](03-ceh-ethical-hacking-master.md) — authorized methodology, reconnaissance concepts, scanning, enumeration, vulnerability assessment, web/network security, wireless concepts and reporting.
 4. [Tools, Safe Labs and Portfolio](04-tools-labs-and-portfolio.md) — tool selection, lab rules, evidence and practice platforms.
+5. [CEH & Cybersecurity English Vocabulary](11-ceh-english-vocabulary.md) — technical words, Hindi meanings and usage examples.
 
 ### Specialist skills
-5. [Wi-Fi Security Testing & Defense](05-wifi-security-defense.md) — 802.11, WPA2/WPA3, enterprise Wi-Fi, router hardening, segmentation, monitoring and authorized assessments.
-6. [Website & Web Application Security](06-website-web-application-security.md) — HTTP, sessions, authentication, authorization, OWASP risks, secure coding, Burp/ZAP and local labs.
-7. [Network Assessment & Vulnerability Management](07-network-penetration-testing-and-vulnerability-management.md) — scoped assessments, Nmap concepts, vulnerability scanners, CVE/CVSS, remediation and retesting.
-8. [SOC Analyst & Blue Team](08-soc-analyst-blue-team.md) — SIEM, EDR, Windows/Linux logs, alert triage, investigations, detection and escalation.
-9. [Incident Response, Cloud, Identity & Governance](09-incident-response-cloud-identity-and-governance.md) — response lifecycle, IAM/MFA, cloud fundamentals, risk and security frameworks.
-10. [Job Preparation, Projects & Interviews](10-career-roadmap-projects-interview.md) — entry-level roles, portfolio projects, resume, interview questions and a 24-week plan.
+6. [Wi-Fi Security Testing & Defense](05-wifi-security-defense.md) — 802.11, WPA2/WPA3, enterprise Wi-Fi, router hardening, segmentation, monitoring and authorized assessments.
+7. [Website & Web Application Security](06-website-web-application-security.md) — HTTP, sessions, authentication, authorization, OWASP risks, secure coding, Burp/ZAP and local labs.
+8. [Network Assessment & Vulnerability Management](07-network-penetration-testing-and-vulnerability-management.md) — scoped assessments, Nmap concepts, vulnerability scanners, CVE/CVSS, remediation and retesting.
+9. [SOC Analyst & Blue Team](08-soc-analyst-blue-team.md) — SIEM, EDR, Windows/Linux logs, alert triage, investigations, detection and escalation.
+10. [Incident Response, Cloud, Identity & Governance](09-incident-response-cloud-identity-and-governance.md) — response lifecycle, IAM/MFA, cloud fundamentals, risk and security frameworks.
+11. [Job Preparation, Projects & Interviews](10-career-roadmap-projects-interview.md) — entry-level roles, portfolio projects, resume, interview questions and a 24-week plan.
 
 ## Recommended learning order
 Networking → Linux → security fundamentals → Kali tool literacy → CEH methodology → Wi-Fi defense → web security → vulnerability management → SOC/incident response → cloud/IAM → capstone and job preparation.
 
 ## Study routine
 - 60–90 minutes daily, five days a week.
-- For every topic: learn the concept, make notes, complete an authorized lab, save sanitized evidence and explain the remediation.
+- For every topic: learn the concept, understand important English words using the vocabulary guide, make notes, complete an authorized lab, save sanitized evidence and explain the remediation.
 - Build a GitHub portfolio of reports, diagrams, lab notes and defensive checklists.
 - Complete projects rather than collecting tool names or copying commands.
 
