@@ -19,6 +19,7 @@ Start here: [Complete Cybersecurity Academy](CYBERSECURITY/README.md).
 - [Incident Response, Cloud, Identity & Governance](CYBERSECURITY/09-incident-response-cloud-identity-and-governance.md)
 - [Job Preparation, Projects & Interviews](CYBERSECURITY/10-career-roadmap-projects-interview.md)
 - [CEH & Cybersecurity English Vocabulary (Hindi meanings)](CYBERSECURITY/11-ceh-english-vocabulary.md)
+- [Burp Suite Master Course — Zero to Advanced (Hindi + English meanings)](CYBERSECURITY/12-burp-suite-master-course.md)
 
 Practice only on systems you own or have explicit written permission to test. The curriculum supports preparation but does not guarantee employment or certification.
 
