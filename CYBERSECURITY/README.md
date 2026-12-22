@@ -20,9 +20,10 @@ Goal: build foundations and practical evidence for entry-level roles such as SOC
 9. [SOC Analyst & Blue Team](08-soc-analyst-blue-team.md) — SIEM, EDR, Windows/Linux logs, alert triage, investigations, detection and escalation.
 10. [Incident Response, Cloud, Identity & Governance](09-incident-response-cloud-identity-and-governance.md) — response lifecycle, IAM/MFA, cloud fundamentals, risk and security frameworks.
 11. [Job Preparation, Projects & Interviews](10-career-roadmap-projects-interview.md) — entry-level roles, portfolio projects, resume, interview questions and a 24-week plan.
+12. [Burp Suite Master Course](12-burp-suite-master-course.md) — beginner-to-advanced Burp Proxy, HTTP, Repeater, Intruder fundamentals, web security testing, API testing, reporting and Hindi-English vocabulary.
 
 ## Recommended learning order
-Networking → Linux → security fundamentals → Kali tool literacy → CEH methodology → Wi-Fi defense → web security → vulnerability management → SOC/incident response → cloud/IAM → capstone and job preparation.
+Networking → Linux → security fundamentals → Kali tool literacy → CEH methodology → Wi-Fi defense → web security → Burp Suite → vulnerability management → SOC/incident response → cloud/IAM → capstone and job preparation.
 
 ## Study routine
 - 60–90 minutes daily, five days a week.
