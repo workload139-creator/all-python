@@ -1,22 +1,84 @@
-# 03 — Operators
+# 03 — Operators (ऑपरेटर / क्रिया-चिह्न)
+
+Operator वे चिन्ह या शब्द हैं जो Values (मानों) पर कोई काम करते हैं।
+
+## शब्दार्थ
+
+| English | हिंदी अर्थ | आसान समझ |
+|---|---|---|
+| Operator | क्रिया-चिह्न | मानों पर काम करने वाला चिन्ह |
+| Operand | जिस मान पर काम हो | जैसे 5 + 2 में 5 और 2 |
+| Arithmetic | अंकगणित | जोड़, घटाव आदि |
+| Comparison | तुलना | दो मानों की तुलना |
+| Logical | तार्किक | शर्तों को जोड़ना |
+| Assignment | मान देना | Variable में Value रखना |
+| Quotient | भागफल | भाग देने पर पूरा भाग |
+| Remainder | शेषफल | भाग के बाद बची संख्या |
+| Precedence | प्राथमिकता क्रम | कौन-सी क्रिया पहले होगी |
+
+## 1. Arithmetic Operators (गणितीय ऑपरेटर)
 
 ```python
 a, b = 17, 5
-print(a + b, a - b, a * b)
-print(a / b, a // b, a % b, a ** b)
-print(a == b, a != b, a >= b)
+print(a + b)   # जोड़: 22
+print(a - b)   # घटाव: 12
+print(a * b)   # गुणा: 85
+print(a / b)   # सामान्य भाग: 3.4
+print(a // b)  # पूरा भाग: 3
+print(a % b)   # शेषफल: 2
+print(a ** b)  # घात: 1419857
 ```
 
-Arithmetic: `+ - * / // % **`. Comparisons: `== != < <= > >=`. Logic: `and or not`. Assignment shortcuts: `+= -= *=`.
+## 2. Comparison Operators (तुलना करने वाले)
+
+`==` बराबर, `!=` बराबर नहीं, `<` छोटा, `<=` छोटा या बराबर, `>` बड़ा, `>=` बड़ा या बराबर। इनका परिणाम `True` या `False` होता है।
+
+```python
+age = 20
+print(age >= 18)  # True
+print(age == 17)  # False
+```
+
+ध्यान दें: `=` Value रखने के लिए है; `==` तुलना के लिए है।
+
+## 3. Logical Operators (तार्किक ऑपरेटर)
+
+- `and`: दोनों शर्तें सही हों।
+- `or`: कम-से-कम एक शर्त सही हो।
+- `not`: परिणाम उलट देता है।
 
 ```python
 age = 20
 has_id = True
-print(age >= 18 and has_id)
+print(age >= 18 and has_id)  # True
 ```
 
-Use parentheses when they improve clarity.
+## 4. Assignment Shortcuts (मान देने के छोटे तरीके)
 
-**Practice:** bill for 3 items; quotient/remainder of 29 divided by 4; check range 10–50; validate non-empty username.
+```python
+score = 10
+score += 5  # score = score + 5
+score -= 2
+score *= 2
+print(score)  # 26
+```
 
-**Mini project:** bill calculator with subtotal, tax and total.
+Parentheses (कोष्ठक) `()` का उपयोग तब करें जब गणना का क्रम साफ दिखाना हो।
+
+## अभ्यास
+
+1. तीन वस्तुओं का Bill (बिल) निकालें।
+2. 29 को 4 से भाग देकर Quotient और Remainder निकालें।
+3. जाँचें कि संख्या 10 से 50 के बीच है या नहीं।
+4. Username खाली न हो, यह जाँचें।
+
+## Mini Project — Bill Calculator (बिल कैलकुलेटर)
+
+तीन वस्तुओं की कीमत जोड़कर Subtotal (उप-योग), Tax (कर) और Total (कुल राशि) निकालें। हर गणना को अलग Variable में रखें।
+
+## Self-test (खुद जाँचें)
+
+1. `/` और `//` में क्या अंतर है?
+2. `% ` किस काम आता है?
+3. `=` और `==` अलग क्यों हैं?
+4. `and` कब True देता है?
