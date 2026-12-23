@@ -1,25 +1,53 @@
-# How to study this course
+# How to Study This Course (इस कोर्स को कैसे पढ़ें)
 
-1. Read one small section, not the entire course in one sitting.
-2. Type each code example yourself. Predict its output before running it.
-3. Change one thing and observe what changes.
-4. Complete exercises in a separate file without copying the solution.
-5. When code fails, read the last line of the traceback first, then trace the call path.
-6. Write at least one test for important behavior.
-7. Explain the concept aloud in your own words.
-8. Build the project from a blank folder after finishing the lesson.
+इस कोर्स में धीरे-धीरे पढ़ें, कोड खुद लिखें और हर Topic (विषय) का अभ्यास करें।
 
-## Suggested session (60 minutes)
-- 10 min: revise yesterday's idea.
-- 15 min: learn one new concept.
-- 25 min: code and solve exercises.
-- 10 min: write notes and commit progress to Git.
+## 1. पढ़ने का तरीका
 
-## Debugging checklist
-- What exact input caused the error?
-- What type is each variable?
-- What does the traceback say?
-- Can I reproduce it with the smallest possible example?
-- What test would prevent this bug in future?
+1. एक बार में छोटा Section (भाग) पढ़ें, पूरा Course एक साथ नहीं।
+2. हर Code Example (कोड का उदाहरण) खुद Type (टाइप / लिखें) करें।
+3. Code चलाने से पहले अनुमान लगाएँ कि उसका Output (परिणाम) क्या होगा।
+4. एक चीज बदलें और देखें कि परिणाम कैसे बदलता है।
+5. Exercises (अभ्यास) को बिना Solution (हल) कॉपी किए अलग फाइल में पूरा करें।
+6. Code में Error (गलती) आए तो Traceback (त्रुटि का पूरा विवरण) की आखिरी लाइन पहले पढ़ें।
+7. महत्वपूर्ण काम के लिए कम-से-कम एक Test (जाँच) लिखें।
+8. सीखी हुई बात को अपनी भाषा में बोलकर समझाएँ।
+9. Lesson पूरा होने पर खाली Folder से Project खुद बनाएँ।
 
-Do not measure progress by lines of code or videos watched. Measure it by problems solved independently.
+## 2. शब्दों के अर्थ
+
+| English word | हिंदी अर्थ | आसान समझ |
+|---|---|---|
+| Section | भाग | पाठ का छोटा हिस्सा |
+| Topic | विषय | जिस चीज को सीख रहे हैं |
+| Example | उदाहरण | समझाने के लिए दिया गया नमूना |
+| Output | परिणाम | Code चलने के बाद मिलने वाला जवाब |
+| Exercise | अभ्यास | खुद हल करने वाला सवाल |
+| Solution | हल | सवाल का जवाब या तरीका |
+| Error | त्रुटि / गलती | जब Code अपेक्षा के अनुसार काम न करे |
+| Traceback | त्रुटि विवरण | Python द्वारा बताई गई Error की जगह और रास्ता |
+| Debugging | गलती ढूँढना और ठीक करना | Code में समस्या का कारण खोजना |
+| Test | जाँच | यह देखना कि Code सही काम करता है या नहीं |
+| Project | परियोजना | किसी उपयोगी काम के लिए बनाया गया प्रोग्राम |
+| Commit | बदलाव का रिकॉर्ड | Git में बदलाव सुरक्षित करना |
+
+## 3. Suggested Study Session (60 मिनट का सुझाया अभ्यास)
+
+- 10 मिनट: कल सीखी बात दोहराएँ (Revise = पुनरावृत्ति)।
+- 15 मिनट: एक नया Concept (अवधारणा) सीखें।
+- 25 मिनट: Code लिखें और सवाल हल करें।
+- 10 मिनट: Notes (नोट्स) बनाएँ और Git में Progress (प्रगति) का Commit करें।
+
+## 4. Debugging Checklist (गलती खोजने की सूची)
+
+- किस Input (इनपुट / दिए गए डेटा) से Error आई?
+- हर Variable (चर / डेटा रखने का नाम) का Type (प्रकार) क्या है?
+- Traceback क्या बता रहा है?
+- क्या सबसे छोटे उदाहरण से Error दोबारा आ सकती है?
+- भविष्य में यह गलती रोकने के लिए कौन-सा Test लिख सकते हैं?
+
+## 5. अपनी Progress कैसे मापें?
+
+Progress (प्रगति) को लिखी गई Code Lines या देखे गए Videos से न मापें। यह देखें कि आप कितनी समस्याएँ बिना मदद के हल कर सकते हैं।
+
+**याद रखें:** पहले समझें, फिर खुद लिखें, फिर चलाएँ और अंत में परिणाम समझाएँ।
