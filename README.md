@@ -53,6 +53,18 @@ Start here: [English Learning Academy](ENGLISH/README.md) — [Full English Cour
 
 Learn English from beginner level: word meanings, sentence formation, grammar, daily conversation, listening, speaking, reading, writing, college/workplace communication, interviews and technical English.
 
+
+## Track 5 — Frontend Web Development Master (HTML + CSS + JavaScript)
+
+Start here: [Frontend Web Development Master Academy](WEB-DEVELOPMENT/README.md).
+
+- [HTML Master — Zero to Advanced](WEB-DEVELOPMENT/HTML/README.md)
+- [CSS Master — Zero to Advanced](WEB-DEVELOPMENT/CSS/README.md)
+- [JavaScript Master — Zero to Advanced](WEB-DEVELOPMENT/JAVASCRIPT/README.md)
+- [Frontend Projects — Beginner to Advanced](WEB-DEVELOPMENT/PROJECTS.md)
+
+Learn HTML structure, forms, semantic accessibility and SEO; CSS selectors, Box Model, Flexbox, Grid, responsive layouts and animations; JavaScript fundamentals, DOM, events, modern syntax, async/await, Fetch API, modules, security and testing. Lessons include Hindi meanings, code explanations, exercises and projects.
+
 ## Learning rules
 
 Practice consistently, take notes, complete exercises and projects, interpret results, document mistakes and build a portfolio. Do not just copy-paste. See [How to study this course](STUDY_METHOD.md).
