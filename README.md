@@ -2,10 +2,25 @@
 
 Hindi + English learning repository. Python, cybersecurity, data tools and English are **separate learning tracks**. You can study them independently.
 
+## How lessons are written (पाठ पढ़ाने का तरीका)
+
+The learning standard for this repository is **English + Hindi**:
+
+- Explain every important English technical word with its Hindi meaning and a simple explanation.
+- Keep real programming syntax, commands, filenames and API names unchanged; explain them in Hindi.
+- Explain code examples line by line where useful.
+- Include practical steps, expected output, exercises, homework and a short self-test.
+- Explain common errors and safe ways to debug them.
+- Do not ask learners to copy code without understanding it.
+
+**शब्दों का उदाहरण:** Variable = चर (डेटा रखने के लिए नाम); Function = फ़ंक्शन (किसी खास काम को करने वाला कोड); Debugging = गलती ढूँढकर ठीक करना।
+
 ## Track 1 — Python Zero to Advanced
-Start with [Python Roadmap](ROADMAP.md), [Setup](00-setup/README.md), [Study method](STUDY_METHOD.md), and [Python projects](projects/README.md). Lessons cover beginner, intermediate, advanced, backend, data and AI topics. Beginner lessons include Hindi explanations, English word meanings and speaking/writing practice.
+
+Start with [Python Roadmap](ROADMAP.md), [Setup](00-setup/README.md), [Study method](STUDY_METHOD.md), and [Python projects](projects/README.md). Lessons cover beginner, intermediate, advanced, backend, data and AI topics.
 
 ## Track 2 — Cybersecurity & Ethical Hacking (separate, job-oriented)
+
 Start here: [Complete Cybersecurity Academy](CYBERSECURITY/README.md).
 
 - [Networking Master](CYBERSECURITY/01-networking-master.md)
@@ -24,6 +39,7 @@ Start here: [Complete Cybersecurity Academy](CYBERSECURITY/README.md).
 Practice only on systems you own or have explicit written permission to test. The curriculum supports preparation but does not guarantee employment or certification.
 
 ## Track 3 — Excel + SQL + MySQL + PostgreSQL
+
 Start here: [Data Tools Academy](DATA-TOOLS/README.md).
 
 - [Excel Master](DATA-TOOLS/01-excel-master.md)
@@ -32,9 +48,11 @@ Start here: [Data Tools Academy](DATA-TOOLS/README.md).
 - [PostgreSQL Master](DATA-TOOLS/04-postgresql-master.md)
 
 ## Track 4 — English Master (separate)
+
 Start here: [English Learning Academy](ENGLISH/README.md) — [Full English Course](ENGLISH/01-english-master-course.md).
 
-Learn English from beginner level: word meanings, sentence formation, grammar, daily conversation, listening, speaking, reading, writing, college/workplace communication, interviews and technical English. The aim is to help you understand, speak and write English with regular practice.
+Learn English from beginner level: word meanings, sentence formation, grammar, daily conversation, listening, speaking, reading, writing, college/workplace communication, interviews and technical English.
 
 ## Learning rules
-Practice consistently, take notes, complete exercises and projects, interpret results, document mistakes and build a portfolio. Do not just copy-paste.
+
+Practice consistently, take notes, complete exercises and projects, interpret results, document mistakes and build a portfolio. Do not just copy-paste. See [How to study this course](STUDY_METHOD.md).
