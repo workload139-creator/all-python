@@ -1,99 +1,47 @@
-# English Master Course — Speak, Understand, Read and Write
+# English Master Course — Zero to Confident (Hindi Medium)
 
-**A separate English-learning track.** This course is designed for a Hindi-speaking beginner who wants to understand everyday English, speak confidently, read instructions, write messages/emails and understand technical English used in Python, networking and CEH.
+यह course उन लोगों के लिए है जो English बिल्कुल शुरुआत से सीखना चाहते हैं। इसमें केवल grammar नहीं, बल्कि **समझना, बोलना, पढ़ना और लिखना** चारों skills सिखाई जाएँगी।
 
-The aim is practical communication, not memorizing difficult grammar. Study 45–60 minutes daily. Progress depends on consistent speaking, listening, reading and writing practice.
+## शुरुआत कैसे करें
 
-## How every lesson works
-1. English word or sentence.
-2. Hindi meaning.
-3. Easy pronunciation hint (approximate, not a replacement for listening).
-4. Real-life example.
-5. Speak aloud.
-6. Write your own sentence.
-7. Short revision test.
+पहले [English Learning Academy](README.md) खोलें और [Lesson 00](LESSONS/00-how-to-start.md) से क्रम में पढ़ें। बीच के पाठ छोड़कर सीधे tenses पर न जाएँ।
 
-## Course roadmap
+## पूरा पाठ्यक्रम
 
-| Stage | Topics | Outcome |
-|---|---|---|
-| 1. Beginner | Alphabet sounds, greetings, introductions, numbers, days, time, common objects | Introduce yourself and understand simple sentences |
-| 2. Sentence building | Subject, verb, object, am/is/are, have/has, this/that, there is/are | Make basic correct sentences |
-| 3. Daily conversation | Family, college, travel, shopping, phone calls, asking directions | Handle common conversations |
-| 4. Tenses | Present, past, future; simple, continuous and perfect forms | Talk about now, past and future |
-| 5. Questions | WH words, yes/no questions, negatives, polite requests | Ask and answer clearly |
-| 6. Grammar | Articles, pronouns, prepositions, adjectives, adverbs, conjunctions, modals | Improve sentence accuracy |
-| 7. Listening & pronunciation | Common sounds, word stress, connected speech, listening to short dialogues | Understand spoken English better |
-| 8. Reading | Short stories, instructions, notices, news summaries, technical documentation | Read and understand useful material |
-| 9. Writing | Paragraphs, daily diary, applications, messages, emails, summaries | Write clear everyday English |
-| 10. Speaking fluency | Daily 1-minute talks, role-play, describing events, opinions | Speak without translating every word |
-| 11. Professional English | Resume, interview, teamwork, meetings, explaining projects | Communicate in college and job settings |
-| 12. Technical English | Python, web development, networking, cybersecurity and CEH vocabulary | Understand technical lessons and explain findings |
+[विस्तृत Level-wise Roadmap](ROADMAP.md)
 
-## Daily 50-minute routine
-- 10 min: learn 5–8 useful words with Hindi meanings.
-- 10 min: listen to a short English passage and repeat it aloud.
-- 10 min: learn one sentence pattern/grammar point.
-- 10 min: speak about one topic and record yourself.
-- 10 min: write 5–8 sentences; correct them and read them aloud.
+### Level 0 — बिल्कुल शुरुआत
+- [00. पढ़ाई कैसे करें](LESSONS/00-how-to-start.md)
+- [01. Alphabet और Spelling](LESSONS/01-alphabet-and-spelling.md)
+- [02. Sounds और Pronunciation](LESSONS/02-sounds-and-pronunciation.md)
+- [03. रोज़मर्रा के शुरुआती शब्द](LESSONS/03-first-100-words.md)
 
-## Starter lesson — introduce yourself
+### Level 1 — वाक्य बनाना
+- [04. Pronouns और Am/Is/Are](LESSONS/04-pronouns-and-be-verbs.md)
+- [05. Basic Sentence Building](LESSONS/05-basic-sentence-building.md)
+- [06. Questions और Negative Sentences](LESSONS/06-questions-and-negatives.md)
 
-| English | Hindi meaning |
-|---|---|
-| Hello. | नमस्ते। |
-| My name is ____. | मेरा नाम ____ है। |
-| I am a student. | मैं विद्यार्थी हूँ। |
-| I live in India. | मैं भारत में रहता/रहती हूँ। |
-| I am learning English. | मैं अंग्रेज़ी सीख रहा/रही हूँ। |
-| I want to become a software developer. | मैं सॉफ्टवेयर डेवलपर बनना चाहता/चाहती हूँ। |
-| Could you please help me? | क्या आप कृपया मेरी मदद कर सकते हैं? |
-| I do not understand. | मुझे समझ नहीं आया। |
-| Please speak slowly. | कृपया धीरे बोलिए। |
-| Could you repeat that? | क्या आप उसे दोहरा सकते हैं? |
+### Level 2 — रोज़मर्रा की बातचीत
+- [07. Daily Conversation](LESSONS/07-daily-conversation.md)
 
-### Basic sentence formula
+### Level 3 — शुरुआती Grammar
+- [08. Present Simple Tense](LESSONS/08-present-simple.md)
 
-**Subject + Verb + Object**
+### Level 4 — चारों Skills
+- [09. Listening, Speaking, Reading, Writing](LESSONS/09-listening-speaking-reading-writing.md)
 
-- I learn Python. — मैं Python सीखता/सीखती हूँ।
-- I read a book. — मैं एक किताब पढ़ता/पढ़ती हूँ।
-- I write code. — मैं code लिखता/लिखती हूँ।
+## आगे के स्तर
 
-### Common question words
+अगले lessons में क्रम से singular/plural, have/has, articles, prepositions, present continuous/perfect, past/future tenses, सभी जरूरी grammar, listening dialogues, pronunciation, reading passages, paragraph writing, applications, emails, interview और technical English जोड़ी जाएगी। पूरा क्रम [Roadmap](ROADMAP.md) में है।
 
-| Word | Meaning | Example |
-|---|---|---|
-| What | क्या | What is your name? — आपका नाम क्या है? |
-| Why | क्यों | Why are you learning? — आप क्यों सीख रहे हैं? |
-| When | कब | When is the class? — क्लास कब है? |
-| Where | कहाँ | Where do you live? — आप कहाँ रहते हैं? |
-| Who | कौन | Who is your teacher? — आपके शिक्षक कौन हैं? |
-| How | कैसे | How are you? — आप कैसे हैं? |
-| Which | कौन-सा | Which course do you study? — आप कौन-सा course पढ़ते हैं? |
+## सीखने का नियम
 
-## Speaking practice rules
-- Speak aloud every day, even if you make mistakes.
-- Start with short, correct sentences; increase length gradually.
-- Do not wait for a perfect accent. Focus on clarity and confidence.
-- Learn words inside sentences, not as isolated lists.
-- Record a one-minute voice note weekly and compare progress.
-- Ask for corrections and rewrite the corrected sentence.
+हर lesson में:
+1. English शब्द/वाक्य।
+2. उसका Hindi अर्थ।
+3. आसान नियम और उदाहरण।
+4. आम गलती और सही सुधार।
+5. बोलने और लिखने का अभ्यास।
+6. Homework और छोटा test।
 
-## Writing practice
-Write a small daily diary:
-1. Today I woke up at ____.
-2. I studied ____.
-3. I learned ____.
-4. I found ____ difficult.
-5. Tomorrow I will ____.
-
-## Weekly milestones
-- Week 1–2: introduce yourself; 100 useful words; 10 basic sentence patterns.
-- Week 3–4: daily routines, questions and simple present/past/future.
-- Week 5–6: 2-minute conversation and a short paragraph.
-- Week 7–8: read simple articles and write messages/emails.
-- Week 9–10: explain your Python project in simple English.
-- Week 11–12: mock interview, technical explanation and a 3-minute talk.
-
-This is a roadmap, not a fluency guarantee. Repeat stages until you can use them naturally.
+कोई भी स्तर केवल पढ़ लेने से पूरा नहीं होता। अपने वाक्य खुद बनाकर बोलें और लिखें। Fluency अभ्यास से आती है, किसी तय समय की गारंटी नहीं है।
