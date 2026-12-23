@@ -1,33 +1,42 @@
-# Capstone — Ship your own application
+# Capstone — Ship Your Own Application (अपना ऐप बनाकर तैयार करें)
 
-Choose a useful problem: student records, inventory, finance tracker, tournament manager, booking or learning tracker.
+एक उपयोगी समस्या चुनें: student records (विद्यार्थी रिकॉर्ड), inventory (माल-सामान), finance tracker (आर्थिक हिसाब), tournament manager (टूर्नामेंट प्रबंधन), booking (बुकिंग) या learning tracker (सीखने की प्रगति का हिसाब)।
 
-## Deliverables
-1. Problem statement and user stories.
-2. Architecture diagram and folder structure.
-3. Database schema and migrations.
-4. API contract and input validation.
-5. Authentication and server-side authorization where needed.
-6. Unit and integration tests.
-7. Logging, configuration and secret management.
-8. Deployment guide and health endpoint.
-9. Backup/restore notes.
-10. README with screenshots, setup and limitations.
+## Deliverables (जमा करने योग्य चीजें)
 
-Suggested layout:
+1. Problem statement (समस्या का विवरण) और user stories (उपयोगकर्ता क्या करना चाहता है, इसकी छोटी कहानियाँ)।
+2. Architecture diagram (सॉफ्टवेयर की बनावट का चित्र) और folder structure (फोल्डरों की व्यवस्था)।
+3. Database schema (डेटाबेस का ढाँचा) और migrations (डेटाबेस में बदलावों का रिकॉर्ड)।
+4. API contract (API से भेजे और पाए जाने वाले डेटा के नियम) और input validation (इनपुट की जाँच)।
+5. Authentication (पहचान की पुष्टि) और जहाँ जरूरी हो server-side authorization (सर्वर पर अनुमति की जाँच)।
+6. Unit and integration tests (छोटे हिस्सों और जुड़े हुए हिस्सों की जाँच)।
+7. Logging (गतिविधियों का रिकॉर्ड), configuration (सेटिंग) और secret management (गुप्त जानकारी को सुरक्षित रखना)।
+8. Deployment guide (सर्वर पर चलाने का निर्देश) और health endpoint (ऐप सही चल रहा है या नहीं, जाँचने वाला URL)।
+9. Backup/restore notes (सुरक्षित प्रति बनाने और वापस लाने के निर्देश)।
+10. README में screenshots (स्क्रीनशॉट), setup (तैयारी) और limitations (सीमाएँ)।
+
+## Suggested Layout (फोल्डर का सुझाया ढाँचा)
+
 ```text
 app/
-  api/          # routes and schemas
-  services/     # business rules
-  repositories/ # database access
-  models/       # persistence models
-  core/         # settings/security
+  api/          # routes and schemas (URL रास्ते और डेटा के ढाँचे)
+  services/     # business rules (काम के नियम)
+  repositories/ # database access (डेटाबेस तक पहुँच)
+  models/       # persistence models (डेटा सहेजने के मॉडल)
+  core/         # settings/security (सेटिंग और सुरक्षा)
 tests/
 migrations/
 README.md
 ```
 
-Keep design as simple as requirements allow. A capstone is done when another developer can install it and verify behavior, not merely when a home page looks attractive.
+Requirements (जरूरतें) जितनी अनुमति दें, Design (बनावट) उतना ही सरल रखें। Capstone तब पूरा माना जाएगा जब दूसरा Developer इसे Install करके चला सके और इसके व्यवहार की जाँच कर सके — केवल Home Page सुंदर दिखने से Project पूरा नहीं होता।
 
-## Review
-Can another person run it? Are secrets absent from Git? Are edge cases tested? Can users access another user's data? Are schema changes reproducible? Can data be backed up/restored? Are limitations documented?
+## Review (जाँच)
+
+- क्या दूसरा व्यक्ति ऐप चला सकता है?
+- क्या Git में Secrets (पासवर्ड, API Keys या Tokens) नहीं हैं?
+- क्या अलग-अलग परिस्थितियों की जाँच की गई है?
+- क्या कोई User दूसरे User का डेटा देख सकता है?
+- क्या Database में बदलाव दोबारा लागू किए जा सकते हैं?
+- क्या डेटा का Backup और Restore किया जा सकता है?
+- क्या Project की सीमाएँ लिखी गई हैं?
